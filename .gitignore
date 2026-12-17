@@ -11,3 +11,7 @@ data/processed/
 *.sqlite3
 .DS_Store
 Thumbs.db
+
+# Local learning context
+progress/current.md
+progress/weaknesses.md

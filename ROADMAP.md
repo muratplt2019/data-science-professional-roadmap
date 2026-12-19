@@ -36,8 +36,8 @@ and modern AI Engineering practices.
 - [x] SQL queries and filtering
 - [x] Aggregate functions
 - [x] JOIN types
-- [ ] GROUP BY and HAVING reinforcement
-- [ ] Business-oriented SQL exercises
+- [x] GROUP BY and HAVING reinforcement
+- [x] Business-oriented SQL exercises
 - [ ] Git branching and merging
 - [ ] GitHub workflows
 

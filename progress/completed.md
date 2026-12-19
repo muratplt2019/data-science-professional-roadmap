@@ -92,6 +92,7 @@ milestones, and practical learning achievements.
 | 15 | Customer metrics |
 | 16 | LEFT JOIN |
 | 17 | JOIN types |
+| 18 | [Customer loyalty analysis](../ecommerce-product-analytics/sql/18_customer_loyalty_analysis.sql) |
 
 [View SQL Exercises](../ecommerce-product-analytics/sql/)
 
@@ -102,7 +103,7 @@ milestones, and practical learning achievements.
 | Category | Progress |
 |----------|----------|
 | Development environment | Completed |
-| SQL exercise files | 17 |
+| SQL exercise files | 18 |
 | Completed modules | 0 / 32 |
 | Completed phases | 0 / 8 |
 | Completed portfolio projects | 0 / 5 |

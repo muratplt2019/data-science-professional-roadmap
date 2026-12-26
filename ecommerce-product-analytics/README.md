@@ -68,3 +68,32 @@ ecommerce-product-analytics/
 ├── tests/
 ├── README.md
 └── requirements.txt
+```
+## SQL Analysis
+
+The SQL analysis currently covers the following topics:
+
+- Database schema design
+- Relational database modeling
+- Data filtering and sorting
+- Aggregate functions
+- JOIN operations
+- Sales performance analysis
+- Customer spending analysis
+- Customer loyalty analysis
+
+### Customer Loyalty Analysis
+
+The objective is to identify customers who have
+completed at least two orders and spent more than
+4,000 TRY in total.
+
+The analysis includes:
+
+- Multiple INNER JOIN operations
+- Customer-level aggregation
+- Distinct order counting
+- Revenue calculation
+- Business rule filtering
+
+[View SQL Analysis](sql/18_customer_loyalty_analysis.sql)

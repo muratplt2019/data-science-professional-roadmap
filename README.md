@@ -27,10 +27,14 @@ data-driven applications and intelligent systems.
 | Category | Status |
 |----------|--------|
 | Current Phase | Software and Data Foundations |
-| Current Module | PostgreSQL and Git |
+| Current Module | 02 — Advanced Python |
 | Active Project | E-Commerce Product Analytics |
-| Completed Modules | 0 / 32 |
+| Completed Modules | 1 / 32 |
 | Completed Projects | 0 / 5 |
+
+In Module 01, I built a [customer performance report](ecommerce-product-analytics/sql/19_customer_performance_report.sql)
+that includes customers with no completed orders. It tracks order count,
+units purchased, total spending, and average order value.
 
 ## Learning Roadmap
 

@@ -24,7 +24,7 @@ milestones, and practical learning achievements.
 
 ### Module 01 — PostgreSQL and Git
 
-**Status:** In Progress
+**Status:** Completed
 
 **Project:** E-Commerce Product Analytics
 
@@ -70,6 +70,18 @@ milestones, and practical learning achievements.
 - [x] Customer spending analysis
 - [x] Customer order metrics
 - [x] Customer analysis using LEFT JOIN
+- [x] Customer loyalty analysis using distinct order counts and spending thresholds
+- [x] Customer performance reporting with zero-order customers and safe division
+
+#### Git and GitHub
+
+- [x] Stage changes and write focused commits using Conventional Commits
+- [x] Create, publish, merge, and clean up branches
+- [x] Resolve a merge conflict in a separate local practice repository
+- [x] Synchronize local and remote branches with fetch, pull, and prune
+
+Merged pull requests include [the project README update](https://github.com/muratplt2019/data-science-professional-roadmap/pull/1)
+and [the customer performance report](https://github.com/muratplt2019/data-science-professional-roadmap/pull/2).
 
 ### SQL Exercise History
 
@@ -93,6 +105,7 @@ milestones, and practical learning achievements.
 | 16 | LEFT JOIN |
 | 17 | JOIN types |
 | 18 | [Customer loyalty analysis](../ecommerce-product-analytics/sql/18_customer_loyalty_analysis.sql) |
+| 19 | [Customer performance report](../ecommerce-product-analytics/sql/19_customer_performance_report.sql) |
 
 [View SQL Exercises](../ecommerce-product-analytics/sql/)
 
@@ -103,7 +116,7 @@ milestones, and practical learning achievements.
 | Category | Progress |
 |----------|----------|
 | Development environment | Completed |
-| SQL exercise files | 18 |
-| Completed modules | 0 / 32 |
+| SQL exercise files | 19 |
+| Completed modules | 1 / 32 |
 | Completed phases | 0 / 8 |
 | Completed portfolio projects | 0 / 5 |

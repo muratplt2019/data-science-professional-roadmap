@@ -38,12 +38,12 @@ and modern AI Engineering practices.
 - [x] JOIN types
 - [x] GROUP BY and HAVING reinforcement
 - [x] Business-oriented SQL exercises
-- [ ] Git branching and merging
-- [ ] GitHub workflows
+- [x] Git branching, merging, and conflict resolution
+- [x] GitHub workflows with pull requests and branch cleanup
 
 ### Module 02 — Advanced Python
 
-- [ ] Functions and scope
+- [ ] Functions, scope, and namespaces
 - [ ] Data structures
 - [ ] Comprehensions
 - [ ] Iterators and generators
